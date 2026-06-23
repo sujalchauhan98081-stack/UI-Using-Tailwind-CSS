@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Ecommerce UI</title>
+</head>
+
+<body>
+    <nav class="flex justify-between items-center px-10 py-5 shadow-md">
+
+        <h1 class="text-3xl font-bold">
+            ShopX
+        </h1>
+
+        <ul class="flex gap-8 text-lg">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="relative">
+
+            <span class="text-3xl">
+                🛒
+            </span>
+
+            <span id="cartCount" class="absolute -top-2 -right-3 bg-red-500 text-white rounded-full px-2 text-sm">
+                0
+            </span>
+
+        </div>
+
+    </nav>
+    <section class="flex flex-col md:flex-row items-center justify-between px-10 py-20 bg-gray-100">
+
+        <div class="max-w-xl">
+
+            <h1 class="text-5xl font-bold leading-tight">
+                Discover Modern Fashion
+            </h1>
+
+            <p class="mt-6 text-gray-600 text-lg">
+                Upgrade your wardrobe with premium collections.
+            </p>
+
+            <button class="mt-8 bg-black text-white px-8 py-3 rounded-lg hover:bg-gray-800">
+                Shop Now
+            </button>
+
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518"
+            class="w-full md:w-[500px] rounded-xl mt-10 md:mt-0">
+
+    </section>
+    <div class="flex justify-center mb-10">
+
+        <input type="text" id="searchInput" placeholder="Search Products..." class="border p-3 rounded-lg w-[300px]">
+
+    </div>
+    <section class="px-10 py-16">
+
+        <h2 class="text-4xl font-bold text-center mb-12">
+            Featured Products
+        </h2>
+        <div class="flex justify-center gap-5 my-10 flex-wrap">
+
+            <button class="filterBtn bg-black text-white px-5 py-2 rounded" data-category="All">
+                All
+            </button>
+
+            <button class="filterBtn bg-gray-200 px-5 py-2 rounded" data-category="Shoes">
+                Shoes
+            </button>
+
+            <button class="filterBtn bg-gray-200 px-5 py-2 rounded" data-category="Electronics">
+                Electronics
+            </button>
+
+            <button class="filterBtn bg-gray-200 px-5 py-2 rounded" data-category="Fashion">
+                Fashion
+            </button>
+
+        </div>
+
+        <div id="productContainer" class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+        </div>
+
+    </section>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+        <div class="shadow-lg rounded-xl overflow-hidden hover:scale-105 transition">
+
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" class="h-72 w-full object-cover">
+
+            <div class="p-5">
+
+                <h3 class="text-2xl font-semibold">
+                    Nike Shoes
+                </h3>
+
+                <p class="text-gray-600 mt-2">
+                    ₹2999
+                </p>
+
+                <button class="mt-4 bg-black text-white px-5 py-2 rounded">
+                    Buy Now
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </section>
+    <footer class="bg-black text-white text-center py-6">
+
+        <p>
+            © 2026 ShopX. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <div id="cartSidebar" class="fixed top-0 right-0 w-[350px] h-full bg-white shadow-2xl p-5 overflow-y-auto">
+
+        <h2 class="text-3xl font-bold mb-5">
+            Cart
+        </h2>
+        <h3 id="totalPrice" class="text-2xl font-bold mt-5">
+            Total: ₹0
+        </h3>
+
+        <div id="cartItems">
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
